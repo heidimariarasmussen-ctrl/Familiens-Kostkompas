@@ -355,3 +355,652 @@
   }
 ];
 const previous=window.fetch.bind(window);window.fetch=async(...args)=>{const response=await previous(...args);const url=String(args[0] instanceof Request?args[0].url:args[0]);if(url.includes('recipes.json')&&response.ok){const data=await response.clone().json();for(const r of imported)if(!data.some(x=>x.id===r.id))data.push(r);return new Response(JSON.stringify(data),{status:response.status,headers:{'Content-Type':'application/json'}})}return response;};})();
+
+// Det Barnemad – resterende bagværk
+(()=>{const imported=[
+  {
+    "id": "det-barnemad-37",
+    "name": "Kanelgifler med abrikos · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 37,
+    "sourceCategory": "Bagværk",
+    "category": "Mellemmåltider",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 12 stk",
+    "active": "ca. 15 min",
+    "total": "ca. 35 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 37.",
+    "ingredients": [
+      "1 stk Butterdej",
+      "1 dl Abrikosgrød, hjemmelavet",
+      "1 tsk Kanel, Ceylon-kanel (ægte)",
+      "0,5 dl Appelsinsaft (valgfri)"
+    ],
+    "steps": [
+      "Start med at lave butterdejen, og rul den ud til cirka 40x30 cm. Du kan også bruge færdiglavet butterdej.",
+      "Tænd ovnen på 160 grader varmluft.",
+      "Bland abrikosgrød med kanel og friskpresset appelsinsaft, indtil massen er ensartet. Fordel blandingen jævnt på butterdejen, og rul den forsigtigt sammen som en roulade på langs. Du kan tilføje ekstra abrikosgrød, hvis du ønsker mere ”fyld” i kanelgiflerne. Skær rouladen i 12 små stykker, og placer dem på højkant på en bageplade med bagepapir. Pensl eventuelt med lidt af abrikosgrøden, og giv dem et let tryk med håndfladen, så de får form som på billedet.",
+      "Bag kanelgiflerne i 16-18 minutter, eller indtil de er let gyldne. Lad dem køle af før servering."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Behold abrikosen som sødme; brug Ceylonkanel og server evt. med naturel yoghurt. Butterdej gør den til variation/hygge.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 37. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Behold abrikosen som sødme; brug Ceylonkanel og server evt. med naturel yoghurt. Butterdej gør den til variation/hygge."
+    ]
+  },
+  {
+    "id": "det-barnemad-39",
+    "name": "Baconsnurrer med grønkål · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 39,
+    "sourceCategory": "Bagværk",
+    "category": "Frokost",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 10 stk",
+    "active": "ca. 20 min",
+    "total": "ca. 40 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 39.",
+    "ingredients": [
+      "1 stk Pizzadej, hjemmelavet",
+      "200 g Bacon, tern (valgfri)",
+      "75 g Grønkål, dansk, rå",
+      "200 g Flødeost, neutral"
+    ],
+    "steps": [
+      "Start med at lave pizzadejen. Du finder opskriften på den bedste pizzadej på side 56. Alternativt kan du bruge en rulle færdig pizzadej.",
+      "Tænd ovnen på 175 grader varmluft.",
+      "Steg baconternene på en pande, til de er gyldne uden at blive brændte. Tag dem af varmen, og kom dem i en skål. Tilsæt grønkål (frisk eller optøet) samt flødeost, og blend med en stavblender, til cremen får den ønskede konsistens – du kan lade nogle baconstykker forblive små for ekstra tekstur.",
+      "Rul pizzadejen ud til en firkant på cirka 40x30 cm. Smør baconcremen jævnt ud over dejen, og skær den derefter i 10 strimler. Sno hver strimmel ved at dreje enderne modsat hinanden, og form til snurrer. Placer dem på en bageplade med bagepapir, og bag i 12-14 minutter, indtil de er gyldne."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Brug bogens alternativ med kogt/stegt kylling i stedet for bacon, og vælg fuldkornspizzadej for mere fibre.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 39. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Brug bogens alternativ med kogt/stegt kylling i stedet for bacon, og vælg fuldkornspizzadej for mere fibre."
+    ]
+  },
+  {
+    "id": "det-barnemad-41",
+    "name": "Rugbrødsvafler med kanel · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 41,
+    "sourceCategory": "Bagværk",
+    "category": "Morgenmad",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 8 stk",
+    "active": "ca. 20 min",
+    "total": "ca. 25 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 41.",
+    "ingredients": [
+      "200 g Rugbrød",
+      "160 g Banan, moden",
+      "2 stk Æg",
+      "50 g Havremel (valgfri)",
+      "50 g Vand",
+      "1 stk Bagepulver",
+      "1 tsk Kanel, Ceylon-kanel (ægte) (valgfri)"
+    ],
+    "steps": [
+      "Smuldr rugbrød fint i en skål, og tilsæt de øvrige ingredienser, indtil du får en ensartet dej. Du kan bytte havremel ud med hvedemel, grahamsmel eller majsmel.",
+      "For at opnå de bedste vafler i et vaffeljern, er det vigtigt at forvarme jernet grundigt, inden du begynder at bage. Smør vaffeljernet let med smør eller olie, selvom det er non-stick, så vaflerne slipper nemt og får en sprød overflade.",
+      "Fyld jernet jævnt med dej, men undgå at overfylde, så dejen ikke flyder ud. Vent, indtil dampen næsten er forsvundet, før du åbner jernet – det er tegn på, at vaflen er sprød og færdigbagt.",
+      "OBS! Til børn under 12 måneder anbefales det at blende rugbrødet sammen med æg og banan ved hjælp af en stavblender eller minihakker, da små børns maver ikke tåler hele kerner. Læs mere om kerner på side 18."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Brug rugbrød uden hele hårde kerner, og server med kiwi eller bær. Bogen angiver 1 stk bagepulver; kontrollér mængden, inden du bager.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 41. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Brug rugbrød uden hele hårde kerner, og server med kiwi eller bær. Bogen angiver 1 stk bagepulver; kontrollér mængden, inden du bager."
+    ]
+  },
+  {
+    "id": "det-barnemad-43",
+    "name": "Miniboller med havregrød · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 43,
+    "sourceCategory": "Bagværk",
+    "category": "Morgenmad",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 6 stk",
+    "active": "ca. 10 min",
+    "total": "ca. 30 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 43.",
+    "ingredients": [
+      "1,5 dl Havregrød",
+      "1 dl Hvedemel",
+      "1 stk Æg",
+      "2 spsk Vand",
+      "1 tsk Bagepulver"
+    ],
+    "steps": [
+      "Tænd ovnen på 180 grader varmluft.",
+      "Bland alle ingredienserne grundigt sammen i en skål. Jeg anbefaler at bruge en forholdsvis fast havregrød. Hvis din grød virker meget flydende, kan du udelade vandet fra opskriften.",
+      "Dejen skal være klæbrig, men ikke alt for tynd.",
+      "Lav bollerne ved at placere 6 ”klatter” af 1,5 spsk dej pr. bolle på en bageplade med bagepapir.",
+      "Bag bollerne i ca. 16-18 minutter.",
+      "For ekstra smag kan du tilsætte et strejf af kardemomme, kanel, vaniljesukker eller muskatnød til dejen."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Brug afkølede havregrødsrester, og server med æg eller avocado og frugt.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 43. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Brug afkølede havregrødsrester, og server med æg eller avocado og frugt."
+    ]
+  },
+  {
+    "id": "det-barnemad-45",
+    "name": "Bondebrød · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 45,
+    "sourceCategory": "Bagværk",
+    "category": "Frokost",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 16 skiver",
+    "active": "ca. 10 min",
+    "total": "ca. 570 min",
+    "freezer": "5-6 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 45.",
+    "ingredients": [
+      "135 g Hvedemel",
+      "230 g Rugmel",
+      "180 g Æblemos, usødet",
+      "225 g Vand",
+      "0,5 tsk Salt, fint",
+      "1 tsk Tørgær",
+      "2 spsk Citronsaft, friskpresset (valgfri)"
+    ],
+    "steps": [
+      "Rør alle ingredienserne sammen i en stor skå til dejen er glat og jævn. Du kan bruge en røremaskine, en elpisker eller blot en stor ske. Du kan erstatte tørgær med 25 g frisk gær, som du opløser i vandet, inden det kommes i skålen.",
+      "Kom bagepapir i en brødform med på 25-30 cm, og hæld dejen heri. Lad den hæve tildækket 7-8 timer i køleskabet.",
+      "Tænd ovnen på 180 grader over- og undervarme, og bag brødet i 1 time og 15 minutter.",
+      "Jeg anbefaler, at du tilsætter den lille mængde salt, som opskriften angiver, selvom brødet også kan bages uden."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Behold rugmelet, begræns salt og smør med æg, hummus eller avocado. Server C-vitaminrig frugt.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 45. Opbevaring ifølge bogen: 4-5 dage. Fryser: 5-6 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Behold rugmelet, begræns salt og smør med æg, hummus eller avocado. Server C-vitaminrig frugt."
+    ]
+  },
+  {
+    "id": "det-barnemad-47",
+    "name": "Rødkålsboller · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 47,
+    "sourceCategory": "Bagværk",
+    "category": "Frokost",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 15 stk",
+    "active": "ca. 20 min",
+    "total": "ca. 110 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 47.",
+    "ingredients": [
+      "450 g Rødkål, rå",
+      "550 g Vand, lunkent",
+      "70 g Havregryn, finvalsede",
+      "1 pk Tørgær",
+      "150 g Grahamsmel, fuldkornshvedemel",
+      "550 g Hvedemel",
+      "1 tsk Salt, fint (valgfri)",
+      "1 tsk Løgpulver (valgfri)",
+      "1 tsk Spidskommen, stødt (valgfri)"
+    ],
+    "steps": [
+      "Snit rødkålen groft, og kom den i en blender sammen med lunkent vand og havregryn. Hvis du foretrækker at bruge frisk gær, skal du bruge 35 g, som opløses i vandet før det kommes i blenderen. Blend, indtil du får en jævn og glat masse.",
+      "Hæld derefter blandingen over i en stor skål, og tilsæt de resterende ingredienser. Rør dejen sammen med en ske.",
+      "Dæk skålen med et viskestykke, og lad dejen hæve et lunt sted i cirka 1 time.",
+      "Tænd ovnen på 200 grader varmluft.",
+      "Beklæd to bageplader med bagepapir, og brug en ske til at fordele 2-3 spsk dej per bolle på pladerne. Top evt. med sesam eller birkes.",
+      "Bag bollerne i cirka 25-30 minutter, indtil de er sprøde og gennembagte.",
+      "Bollerne vil være mere fugtige end traditionelle boller uden grøntsager. Det er ikke en fejl, men den konsistens, de skal have."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Udelad valgfrit salt, og server bollerne med æg, fisk eller bønnecreme.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 47. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Udelad valgfrit salt, og server bollerne med æg, fisk eller bønnecreme."
+    ]
+  },
+  {
+    "id": "det-barnemad-49",
+    "name": "Laksepakker med broccoli · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 49,
+    "sourceCategory": "Bagværk",
+    "category": "Frokost",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 4 stk",
+    "active": "ca. 20 min",
+    "total": "ca. 40 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 49.",
+    "ingredients": [
+      "1 stk Fuldkornspizzadej, hjemmelavet",
+      "175 g Broccoli, kogt",
+      "125 g Laks, varmrøget",
+      "100 g Pikantost, BUKO",
+      "1,5 tsk Dild, tørret (valgfri)"
+    ],
+    "steps": [
+      "Lav en lækker og nem pizzadej. Mens dejen hæver, kan du forberede resten af ingredienserne til opskriften.",
+      "Tænd ovnen på 200 grader varmluft.",
+      "Mos den kogte broccoli i en skål, eller blend den med en stavblender, hvis du ønsker en glattere konsistens. Tilsæt tørret dild og flødeost, og rør det godt sammen.",
+      "Rul pizzadejen ud på et meldrysset bord til en firkant på 30x40 cm. Del dejen i 8 lige store stykker. Fordel broccolicremen på fire af dejstykkerne, men undgå kanterne. Skær laksen i små stykker, og fordel dem ovenpå cremen.",
+      "Læg de resterende dejstykker over fyldet, og luk kanterne ved at trykke dem sammen med fingrene eller en gaffel. Lav små riller i toppen, så dampen kan slippe ud. Pensl dejen med lidt olie, og læg pakkerne på en bageplade med bagepapir.",
+      "Bag i 15-16 minutter, indtil de er sprøde og gyldne."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Brug gerne frisk tilberedt laks frem for røget laks for mindre salt; behold broccoli og fuldkorn. Fjern alle fiskeben.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 49. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Brug gerne frisk tilberedt laks frem for røget laks for mindre salt; behold broccoli og fuldkorn. Fjern alle fiskeben."
+    ]
+  },
+  {
+    "id": "det-barnemad-50",
+    "name": "Majsbrød · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 50,
+    "sourceCategory": "Bagværk",
+    "category": "Mellemmåltider",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 8 personer",
+    "active": "ca. 10 min",
+    "total": "ca. 40 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 50.",
+    "ingredients": [
+      "2 stk Æg",
+      "175 g Majsmel",
+      "215 g Letmælk",
+      "130 g Smør, smeltet",
+      "2 tsk Bagepulver"
+    ],
+    "steps": [
+      "Tænd ovnen på 200 grader varmluft.",
+      "Pisk æggene grundigt i en skål med en elpisker i 1-2 minutter, indtil de er lette og luftige. Tilsæt derefter de øvrige ingredienser, og rør det hele godt sammen til en ensartet dej. Smør kan nemt erstattes med margarine, og mælken kan skiftes ud med vand eller en anden type mælk, hvis du foretrækker det.",
+      "Hæld dejen i en smurt form på 25x30 cm, og bag den i 26-28 minutter.",
+      "For ekstra smag kan du tilsætte krydderier som tørret oregano, basilikum, karry, ingefær eller kanel til dejen, alt efter hvad du har lyst til."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Behold æggene og server majsbrødet med bønnecreme eller æg og blødt grønt; brug smør i stedet for margarine.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 50. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Behold æggene og server majsbrødet med bønnecreme eller æg og blødt grønt; brug smør i stedet for margarine."
+    ]
+  },
+  {
+    "id": "det-barnemad-51",
+    "name": "Pizzaboller · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 51,
+    "sourceCategory": "Bagværk",
+    "category": "Mellemmåltider",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 6 stk",
+    "active": "ca. 10 min",
+    "total": "ca. 30 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 51.",
+    "ingredients": [
+      "1 dl Havregrød",
+      "1 dl Hvedemel",
+      "1 stk Æg",
+      "2 spsk Vand",
+      "1,5 spsk Tomatpuré",
+      "1 tsk Oregano, tørret (valgfri)",
+      "0,25 tsk Løgpulver (valgfri)",
+      "1 tsk Bagepulver"
+    ],
+    "steps": [
+      "Tænd ovnen på 180 grader varmluft.",
+      "Bland alle ingredienserne sammen i en skål. Hvis havregrøden er lidt for tynd, kan du undlade at tilsætte vand og eventuelt tilføje en smule ekstra mel. Dejen skal være klistret, men stadig fast nok til at arbejde med.",
+      "Brug ca. 1,5 spsk dej per bolle, og læg 6 små klatter direkte på en bageplade med bagepapir. Bollerne behøver ikke formes – de små dejklatter klarer det selv.",
+      "Bag bollerne i cirka 16 minutter til de er gyldne og sprøde."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Server med en blød ægge- eller bønnecreme, så tomat og havre suppleres med jern/protein.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 51. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Server med en blød ægge- eller bønnecreme, så tomat og havre suppleres med jern/protein."
+    ]
+  },
+  {
+    "id": "det-barnemad-53",
+    "name": "Broccolisnegle med laks og flødeost · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 53,
+    "sourceCategory": "Bagværk",
+    "category": "Frokost",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 10 stk",
+    "active": "ca. 15 min",
+    "total": "ca. 40 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 53.",
+    "ingredients": [
+      "1 stk Pizzadej, købedej",
+      "200 g Flødeost, neutral",
+      "225 g Broccoli, kogt",
+      "125 g Laks, varmrøget"
+    ],
+    "steps": [
+      "Tænd ovnen på 170 grader varmluft.",
+      "Smør pizzadejen med flødeost, og mos broccolien let med en gaffel, inden du fordeler den ovenpå. Læg laksestykkerne jævnt over broccolien.",
+      "Rul dejen sammen til en lang pølse, og skær den i 10-12 stykker. Placer dem på en bageplade, og tryk forsigtigt stykkerne flade med hånden, så de bliver lidt større.",
+      "Bag dem i 18-20 minutter til de er gyldne."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Vælg fuldkornsdej og frisk gennemtilberedt laks i stedet for varmrøget for mindre salt. Fjern alle fiskeben.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. Kontrollér for fiskeben. ",
+    "tip": "Kilde: Det Barnemad, side 53. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Vælg fuldkornsdej og frisk gennemtilberedt laks i stedet for varmrøget for mindre salt. Fjern alle fiskeben."
+    ]
+  },
+  {
+    "id": "det-barnemad-55",
+    "name": "Bagt havregrød med hindbær · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 55,
+    "sourceCategory": "Bagværk",
+    "category": "Morgenmad",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 8 personer",
+    "active": "ca. 10 min",
+    "total": "ca. 40 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 55.",
+    "ingredients": [
+      "2 stk Banan, moden",
+      "6 stk Dadler, tørrede (valgfri)",
+      "4 dl Havregryn, finvalsede",
+      "2 dl Hindbær, friske",
+      "3 dl Kokosmælk, dåse",
+      "2 dl Vand",
+      "1 dl Kokosmel"
+    ],
+    "steps": [
+      "Tænd ovnen på 200 grader varmluft.",
+      "Mos bananerne godt med en gaffel, og hak dadlerne fint efter at have fjernet stenene. Kom alle ingredienserne i et fad eller en silikoneform, og rør det hele godt sammen med en gaffel eller ske. Jeg bruger en rund form på 20 cm i diameter. Sæt formen i ovnen, og bag i 30-35 minutter.",
+      "Du kan erstatte kokosmælk med komælk, og både friske og frosne hindbær fungerer fint i opskriften. Halver opskriften, hvis du ønsker en mindre portion – i så fald skal den bages i cirka 25 minutter."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Udelad valgfri dadler hvis bananen er sød nok; skift evt. noget kokosmælk med mælk og servér med lidt glat nøddesmør rørt ud.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 55. Opbevaring ifølge bogen: 1-2 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Udelad valgfri dadler hvis bananen er sød nok; skift evt. noget kokosmælk med mælk og servér med lidt glat nøddesmør rørt ud."
+    ]
+  },
+  {
+    "id": "det-barnemad-56",
+    "name": "Den bedste pizzadej · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 56,
+    "sourceCategory": "Bagværk",
+    "category": "Aftensmad",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 2 pizzabunde",
+    "active": "ca. 20 min",
+    "total": "ca. 65 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 56.",
+    "ingredients": [
+      "625 g Tipo OO hvedemel",
+      "1,5 tsk Tørgær",
+      "400 g Vand",
+      "1 tsk Salt, fint (valgfri)",
+      "4 spsk Olivenolie"
+    ],
+    "steps": [
+      "Kom alle ingredienserne i en skål. Hvis du bruger frisk gær, skal du opløse en halv pakke i 400 g lunkent vand først. Ælt dejen grundigt med hænderne på en let meldrysset bordplade, indtil den er glat og smidig. Form dejen til en kugle, og læg den tilbage i skålen. Dæk skålen med husholdningsfilm, og lad dejen hæve et lunt sted i mindst 30 minutter.",
+      "Tænd ovnen på 250 grader varmluft. Læg dejen på en meldrysset bordplade, og del den i to kugler. Rul hver kugle til runde, flade pizzabunde med en diameter på cirka 40 cm. Sørg for at drysse mel på både kagerullen og bordet, hvis dejen er klistret. Tilføj din ønskede topping, og bag pizzaerne i 8-12 minutter, indtil de er sprøde og gyldne."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Erstat evt. 100–150 g af hvedemelet med fuldkornshvedemel og udelad valgfrit salt. Tilføj protein, grønt og fedt som pizzafyld; dej alene er ikke et måltid.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 56. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Erstat evt. 100–150 g af hvedemelet med fuldkornshvedemel og udelad valgfrit salt. Tilføj protein, grønt og fedt som pizzafyld; dej alene er ikke et måltid."
+    ]
+  },
+  {
+    "id": "det-barnemad-57",
+    "name": "Kanelhapsere med rosiner · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 57,
+    "sourceCategory": "Bagværk",
+    "category": "Mellemmåltider",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 12 stk",
+    "active": "ca. 15 min",
+    "total": "ca. 55 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 57.",
+    "ingredients": [
+      "3 stk Banan, moden",
+      "3 stk Æg",
+      "100 g Mandelmel",
+      "100 g Havregryn, finvalsede",
+      "100 g Mælk/vand",
+      "2 tsk Bagepulver",
+      "1g Salt, fint (valgfri)",
+      "2,5 tsk Kanel, Ceylon-kanel (ægte)",
+      "0,5 dl Rosiner (valgfri)"
+    ],
+    "steps": [
+      "Tænd ovnen på 180 grader varmluft.",
+      "Mos bananerne fint med en gaffel, eller blend dem sammen med æggene ved hjælp af en stavblender. Du kan vælge at bruge vand, komælk eller kokosmælk i opskriften, og du kan erstatte havregryn med havremel, hvis du foretrækker det. Rør alle ingredienserne sammen i en skål, og beklæd en form på 30x25 cm med bagepapir.",
+      "Fordel dejen jævnt i formen, og bag i cirka 35 minutter. Skær små hapsere på 6x4 cm, eller i en størrelse, der passer til dit barn. Undlad evt. rosiner til de helt små."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Udelad valgfrit salt og rosiner til små børn; behold mandelmel og havre og servér evt. med kiwi.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. Undlad evt. seje stykker tørret frugt til børnene. ",
+    "tip": "Kilde: Det Barnemad, side 57. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Udelad valgfrit salt og rosiner til små børn; behold mandelmel og havre og servér evt. med kiwi."
+    ]
+  },
+  {
+    "id": "det-barnemad-59",
+    "name": "Rugsnacks med chokolade · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 59,
+    "sourceCategory": "Bagværk",
+    "category": "Mellemmåltider",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 20 stk",
+    "active": "ca. 15 min",
+    "total": "ca. 100 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 59.",
+    "ingredients": [
+      "8 stk Dadler, tørrede",
+      "50 g Chokolade, mørk (valgfri)",
+      "500 g Rugbrødsblanding",
+      "1 tsk Tørgær",
+      "300 g Vand",
+      "200 g Appelsinsaft (valgfri)",
+      "40 g Mandelmel"
+    ],
+    "steps": [
+      "Fjern stenene fra dadlerne, og skær dem i små stykker. Du kan erstatte dadler med økologiske tørrede figner eller abrikoser.",
+      "Hak chokoladen groft, og bland alle ingredienserne grundigt sammen i en skål. Du kan erstatte appelsinsaften med vand for at reducere sukkerindholdet.",
+      "Brug en spiseske til at forme dejen til ovale klatter, som du lægger på en bageplade med bagepapir. Lad dem hæve i mindst 1 time. Forvarm ovnen til 200 grader varmluft, og bag dem i 16-20 minutter, indtil de får en sprød overflade."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Udelad valgfri chokolade i hverdagen; brug vand frem for appelsinsaft og skær tørret frugt meget fint.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. Undlad evt. seje stykker tørret frugt til børnene. ",
+    "tip": "Kilde: Det Barnemad, side 59. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Udelad valgfri chokolade i hverdagen; brug vand frem for appelsinsaft og skær tørret frugt meget fint."
+    ]
+  },
+  {
+    "id": "det-barnemad-60",
+    "name": "Bananmuffins med blåbær · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 60,
+    "sourceCategory": "Bagværk",
+    "category": "Mellemmåltider",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 12 stk",
+    "active": "ca. 10 min",
+    "total": "ca. 30 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 60.",
+    "ingredients": [
+      "250 g Banan, moden",
+      "70 g Grahamsmel, fuldkornshvedemel",
+      "130 g Hvedemel",
+      "3 stk Æg",
+      "85 g Olie",
+      "2 tsk Vaniljesukker (valgfri)",
+      "2 tsk Bagepulver",
+      "30 g Blåbær, frost"
+    ],
+    "steps": [
+      "Tænd ovnen på 180 grader varmluft.",
+      "Skær bananerne i små tern, eller mos dem let med en gaffel. Bland alle ingredienser i en skål og rør til en jævn dej.",
+      "Bærrene kan vendes i dejen eller placeres ovenpå, inden de bages. De kan også moses i dejen til de helt små.",
+      "Fordel dejen i 12 muffinsforme. Bag dem i cirka 14 minutter, indtil de er gyldne og gennembagte."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Vælg mild ekstra jomfruolivenolie og undlad valgfrit vaniljesukker; behold grahamsmel og æg.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 60. Opbevaring ifølge bogen: 2-3 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Vælg mild ekstra jomfruolivenolie og undlad valgfrit vaniljesukker; behold grahamsmel og æg."
+    ]
+  },
+  {
+    "id": "det-barnemad-61",
+    "name": "Verdens bedste franskbrød · Det Barnemad",
+    "source": "Det Barnemad – Ophelia Thomhav",
+    "sourcePage": 61,
+    "sourceCategory": "Bagværk",
+    "category": "Morgenmad",
+    "number": null,
+    "image": null,
+    "portion": "Original batch: 12 skiver",
+    "active": "ca. 10 min",
+    "total": "ca. 90 min",
+    "freezer": "2-3 mdr.",
+    "tags": [
+      "Det Barnemad",
+      "Bagværk",
+      "batch"
+    ],
+    "description": "Kilde: Det Barnemad – Ophelia Thomhav, side 61.",
+    "ingredients": [
+      "1 spsk Tørgær",
+      "275 g Hvedemel",
+      "275 g Vand",
+      "2 spsk Olivenolie",
+      "0,5 tsk Salt, fint (valgfri)"
+    ],
+    "steps": [
+      "Bland tørgær og mel i en skål, og tilsæt derefter de øvrige ingredienser. Hvis du bruger frisk gær, skal du bruge 1/3 af en pakke, opløse den i vandet og derefter blande de øvrige ingredienser i. Du kan erstatte 75 g af hvedemelet med rugmel, ølandshvedemel, havregryn eller grahamsmel.",
+      "Rør det hele sammen med en gaffel - du kan faktisk røre dejen sammen direkte i brødformen. Brug en form på cirka 20 cm.",
+      "Drys eventuelt med hampefrø eller sesamfrø på toppen af brødet. Dæk formen til med et viskestykke, og lad dejen hæve i 50-60 minutter.",
+      "Forvarm ovnen til 220 grader varmluft, og bag brødet i 2025 minutter, indtil det er gyldent."
+    ],
+    "taste": "Kostkompassets sundhedstweaks (valgfrie): Brug bogens forslag om at erstatte 75 g mel med rug- eller fuldkornsmel; behold olivenolie og server med nærende pålæg.",
+    "child": "Server blødt og i mundrette stykker; undgå hele nødder, hårde kerner og seje stykker. ",
+    "tip": "Kilde: Det Barnemad, side 61. Opbevaring ifølge bogen: 3-4 dage. Fryser: 2-3 mdr. Originalens batchmængder er bevaret. Tider er estimater.",
+    "why": [
+      "Brug bogens forslag om at erstatte 75 g mel med rug- eller fuldkornsmel; behold olivenolie og server med nærende pålæg."
+    ]
+  }
+];const previous=window.fetch.bind(window);window.fetch=async(...args)=>{const response=await previous(...args);const url=String(args[0] instanceof Request?args[0].url:args[0]);if(url.includes('recipes.json')&&response.ok){const data=await response.clone().json();for(const r of imported)if(!data.some(x=>x.id===r.id))data.push(r);return new Response(JSON.stringify(data),{status:response.status,headers:{'Content-Type':'application/json'}})}return response;};})();
